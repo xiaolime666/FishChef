@@ -2,6 +2,8 @@
 -- Target experience: Fishing Chef (PlaceId 88599461076137)
 -- Standalone executor script; no external UI library is required.
 
+local repo = "https://raw.githubusercontent.com/xiaolime666/FishChef/main/"
+
 local TARGET_PLACE_ID = 88599461076137
 local ENV = (getgenv and getgenv()) or _G
 
